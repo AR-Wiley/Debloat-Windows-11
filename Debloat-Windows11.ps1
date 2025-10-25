@@ -1,7 +1,6 @@
 ﻿function Debloat-Windows11 {
 
     $apps = @("Spotify",
-
         "Microsoft.549981C3F5F10", # cortana
         "Microsoft.MicrosoftSolitaireCollection", # microsoft solitaire collection
         "microsoft.windowscommunicationsapps", # mail and calendar
