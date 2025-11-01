@@ -17,7 +17,6 @@
         "Microsoft.ZuneVideo" # movies and video
       )
 
- 
     $InstalledApps = (Get-AppxPackage -AllUsers).Name
 
     # Filter only installed apps
@@ -47,10 +46,8 @@
         Removed = $AppRemovalSuccess
         Failed  = $AppRemovalFailure
     }
-
 }
 
- 
 function Remove-Microsoft365 {
 
     $OfficePackages = Get-Package | Where-Object { $_.Name -match "office" }
@@ -81,5 +78,3 @@ function Remove-Microsoft365 {
     }
 
 }
-
- 
